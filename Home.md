@@ -5,8 +5,10 @@ Ask a home buyer to describe their dream house, and they probably won't begin wi
 With 79 explanatory variables describing (almost) every aspect of residential homes in Ames, Iowa, this competition challenges you to predict the final price of each home.
 
 As this is my second Kaggle competition participation I used advanced Regression Method : Random Forest Technique and Gradian Boosting Method .
+
 2. Data Import 
 Kaggle.com gives two data set Train Data & Test Data
+
 setwd("***********\\Kaggle")
 train<- read.csv("train.csv")
 test <- read.csv("test.csv")
